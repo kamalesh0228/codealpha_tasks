@@ -17,4 +17,4 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 ## Project Link
 
-[Click here to view my Task 2 Application](https://github.com/kamalesh0228/codealpha_tasks)
+[Click here to view my Task 2 Application](https://github.com/kamalesh0228/codealpha_tasks/tree/main/App%20Development%20Task%202/random_quote_generator)
